@@ -1,0 +1,338 @@
+<!DOCTYPE html><html class="light" lang="id"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>KampusReuse - Beranda</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error-container": "#93000a",
+            "primary-fixed": "#b5efd2",
+            "on-tertiary-container": "#bac9bf",
+            "inverse-on-surface": "#eff2eb",
+            "on-primary-fixed-variant": "#16503b",
+            "primary-container": "#245c46",
+            "surface-variant": "#e0e3dd",
+            "inverse-surface": "#2d312d",
+            "on-surface": "#191d19",
+            "on-secondary-container": "#5e6661",
+            "surface-container-highest": "#e0e3dd",
+            "tertiary": "#313e36",
+            "tertiary-fixed": "#d7e6db",
+            "on-secondary": "#ffffff",
+            "on-secondary-fixed": "#151d19",
+            "outline-variant": "#c0c9c2",
+            "on-primary-fixed": "#002115",
+            "tertiary-fixed-dim": "#bbcabf",
+            "secondary-container": "#dce5de",
+            "on-tertiary": "#ffffff",
+            "primary": "#044430",
+            "on-background": "#191d19",
+            "surface-container-high": "#e6e9e3",
+            "secondary-fixed": "#dce5de",
+            "surface-bright": "#f7faf4",
+            "on-primary-container": "#99d2b6",
+            "background": "#f7faf4",
+            "on-tertiary-fixed-variant": "#3c4a42",
+            "surface-dim": "#d8dbd5",
+            "on-surface-variant": "#404944",
+            "inverse-primary": "#99d3b7",
+            "tertiary-container": "#48554d",
+            "on-tertiary-fixed": "#121e18",
+            "error": "#ba1a1a",
+            "primary-fixed-dim": "#99d3b7",
+            "secondary": "#58605b",
+            "on-primary": "#ffffff",
+            "secondary-fixed-dim": "#c0c9c2",
+            "on-secondary-fixed-variant": "#404944",
+            "surface-tint": "#316852",
+            "on-error": "#ffffff",
+            "surface-container": "#ecefe8",
+            "error-container": "#ffdad6",
+            "surface-container-lowest": "#ffffff",
+            "outline": "#707973",
+            "surface-container-low": "#f2f5ee",
+            "surface": "#f7faf4"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.5rem",
+            "margin": "1.25rem",
+            "space-lg": "1.5rem",
+            "space-2xl": "3rem",
+            "space-md": "1rem",
+            "space-xl": "2rem",
+            "space-sm": "0.75rem",
+            "space-2xs": "0.25rem",
+            "gutter": "1rem"
+          },
+          "fontFamily": {
+            "body-lg": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "display": ["Plus Jakarta Sans"],
+            "price-lg": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "headline-lg": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "21px", "fontWeight": "400" }],
+            "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "display": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "price-lg": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "headline-sm": ["17px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex justify-center selection:bg-secondary-container selection:text-primary">
+<!-- Mobile Viewport Shell (390px x auto) -->
+<main class="w-full max-w-[390px] min-h-screen bg-background relative flex flex-col pb-24 shadow-sm">
+<!-- Top App Bar (Shared Component Pattern) -->
+<header class="bg-surface/90 dark:bg-inverse-surface/90 backdrop-blur-md docked full-width top-0 sticky z-40">
+<div class="flex justify-between items-center w-full px-5 h-14 max-w-md mx-auto">
+<span class="text-headline-md font-headline-md font-bold text-primary dark:text-inverse-primary tracking-tight">
+          KampusReuse
+        </span>
+<div class="flex items-center gap-2">
+<button class="relative p-2 rounded-full hover:text-primary dark:hover:text-inverse-primary transition-colors duration-150 active:scale-95 text-on-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-error ring-2 ring-surface"></span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Flow -->
+<div class="px-5 pt-3 flex flex-col gap-6">
+<!-- Welcoming Headline -->
+<section class="flex flex-col gap-1">
+<h1 class="text-headline-lg font-headline-lg text-on-surface tracking-tight">
+          Temukan barang yang kamu butuhkan.
+        </h1>
+<p class="text-body-sm font-body-sm text-secondary">
+          Platform jual beli sirkular mahasiswa ITK Balikpapan
+        </p>
+</section>
+<!-- Prominent Search Bar -->
+<section class="relative flex items-center">
+<span class="material-symbols-outlined absolute left-3.5 text-outline text-[20px] pointer-events-none">search</span>
+<input class="w-full h-[46px] pl-10 pr-4 bg-surface-container-lowest border border-outline-variant rounded-xl text-body-md font-body-md text-on-surface placeholder:text-outline focus:outline-none focus:border-primary-container focus:ring-1 focus:ring-primary-container transition-all" placeholder="Cari buku, kalkulator, perlengkapan kos…" type="text">
+</section>
+<!-- Category Shortcuts -->
+<section>
+<div class="grid grid-cols-4 gap-2">
+<!-- Item 1: Buku Kuliah -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-14 h-14 rounded-2xl bg-secondary-container/60 flex items-center justify-center group-active:scale-95 transition-transform duration-150 border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary-container text-[26px]">menu_book</span>
+</div>
+<span class="text-label-sm font-label-sm text-on-surface text-center leading-tight">Buku Kuliah</span>
+</div>
+<!-- Item 2: Alat Akademik -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-14 h-14 rounded-2xl bg-secondary-container/60 flex items-center justify-center group-active:scale-95 transition-transform duration-150 border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary-container text-[26px]">calculate</span>
+</div>
+<span class="text-label-sm font-label-sm text-on-surface text-center leading-tight">Alat Akademik</span>
+</div>
+<!-- Item 3: Perlengkapan Kos -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-14 h-14 rounded-2xl bg-secondary-container/60 flex items-center justify-center group-active:scale-95 transition-transform duration-150 border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary-container text-[26px]">bed</span>
+</div>
+<span class="text-label-sm font-label-sm text-on-surface text-center leading-tight">Perlengkapan Kos</span>
+</div>
+<!-- Item 4: Lainnya -->
+<div class="flex flex-col items-center gap-2 group cursor-pointer">
+<div class="w-14 h-14 rounded-2xl bg-secondary-container/60 flex items-center justify-center group-active:scale-95 transition-transform duration-150 border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary-container text-[26px]">grid_view</span>
+</div>
+<span class="text-label-sm font-label-sm text-on-surface text-center leading-tight">Lainnya</span>
+</div>
+</div>
+</section>
+<!-- Promotional Banner -->
+<section class="bg-secondary-container/50 rounded-2xl p-4 flex flex-col gap-1 border border-outline-variant/40">
+<div class="flex items-center gap-1.5 text-primary-container">
+<span class="material-symbols-outlined text-[18px]">eco</span>
+<span class="text-label-md font-label-md font-semibold text-primary-container tracking-tight">Barang lama, kesempatan baru.</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">
+          Belanja hemat &amp; ramah lingkungan sesama mahasiswa ITK
+        </p>
+</section>
+<!-- Section: Pilihan untukmu -->
+<section class="flex flex-col gap-3">
+<div class="flex justify-between items-baseline">
+<h2 class="text-headline-sm font-headline-sm text-on-surface">Pilihan untukmu</h2>
+<a class="text-label-md font-label-md text-primary-container hover:underline" href="#">Lihat semua</a>
+</div>
+<!-- 2-Column Product Grid -->
+<div class="grid grid-cols-2 gap-3.5">
+<!-- Product Card 1 -->
+<article class="bg-surface-container-lowest border border-outline-variant/50 rounded-2xl overflow-hidden flex flex-col group active:scale-[0.99] transition-transform duration-150">
+<div class="relative w-full aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A pristine scientific calculator model Casio fx-991EX sitting neatly on a minimalist light birch wooden student desk. Clean daylight from an adjacent window creates soft, gentle shadows, evoking a calm Nordic aesthetic. In the soft-focus background, an engineering notebook and mechanical pencil rest peacefully. High-clarity commercial secondhand item photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzUlR88nVpQrD6v0Gv4he3UmfFeL21b-FgML3qrugo75rw73Q0fEmGDbp4xnIGEjRX33B5CB7jbSeAGc73W6ZSf9cRAqykYRSSyiwT-DzSmFZNC_5Gj-A6zzCPpE_yqhcHnR9uWpG54iMVNAvL1j1RbvG9vvSgNXqesr8PkNyoQSVtvHLXhacHmDdeD_fM9BczEQ7Xi-wwGwLtUsxkF2avq6dusZcDpsx_VtPFY-rV9fIe322tmF8">
+<button class="absolute top-2 right-2 w-8 h-8 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center text-outline hover:text-primary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="p-3 flex flex-col gap-1.5 flex-1 justify-between">
+<div>
+<span class="inline-block bg-secondary-container text-primary-container text-label-sm font-label-sm px-2 py-0.5 rounded-md mb-1">
+                  Kondisi baik
+                </span>
+<h3 class="text-body-md font-body-md font-semibold text-on-surface line-clamp-1 leading-snug">
+                  Kalkulator Casio fx-991EX
+                </h3>
+<p class="text-body-sm font-body-sm text-outline flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[13px]">location_on</span>
+                  ITK Kampus
+                </p>
+</div>
+<p class="text-price-lg font-price-lg text-primary-container pt-1">
+                Rp150.000
+              </p>
+</div>
+</article>
+<!-- Product Card 2 -->
+<article class="bg-surface-container-lowest border border-outline-variant/50 rounded-2xl overflow-hidden flex flex-col group active:scale-[0.99] transition-transform duration-150">
+<div class="relative w-full aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A thick academic university physics textbook by Halliday and Resnick resting upright against a smooth pale sage green background. The book is in exceptional mint condition with crisp edges and undamaged cover. Bright, pure daylight photography inspired by Scandinavian minimalist design with zero visual clutter and serene composition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjrVkdebxg72h_WS3OuZgpmOCt-ywnXJmIAriJBz6p0pOpi06ca7puq8Phoy85ueGn4W6Mtbsx8YC-YyE52Ld6Sjhghyxz2zL8uOzLn6VHg3mV7zQ1jGYiuQ3kIAyO4MDBldnVVM3rD8ahgltnsi2KDCQrdgGYsMoLmGsyAiTvrDW5LNgI3lxgxcMGgy2QQ0-nXVCwLXSwq9o2tBR5kHMItZgkjRvFbdTHTAcH0xqtTAaLL_fet4M">
+<button class="absolute top-2 right-2 w-8 h-8 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center text-outline hover:text-primary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="p-3 flex flex-col gap-1.5 flex-1 justify-between">
+<div>
+<span class="inline-block bg-secondary-container text-primary-container text-label-sm font-label-sm px-2 py-0.5 rounded-md mb-1">
+                  Seperti Baru
+                </span>
+<h3 class="text-body-md font-body-md font-semibold text-on-surface line-clamp-1 leading-snug">
+                  Buku Fisika Dasar Halliday
+                </h3>
+<p class="text-body-sm font-body-sm text-outline flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[13px]">location_on</span>
+                  Gedung A ITK
+                </p>
+</div>
+<p class="text-price-lg font-price-lg text-primary-container pt-1">
+                Rp85.000
+              </p>
+</div>
+</article>
+<!-- Product Card 3 -->
+<article class="bg-surface-container-lowest border border-outline-variant/50 rounded-2xl overflow-hidden flex flex-col group active:scale-[0.99] transition-transform duration-150">
+<div class="relative w-full aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A sleek white minimalist LED desk lamp with an adjustable goose neck resting on a clean white laminate study surface. Soft ambient daylight illuminates the contemporary geometric design. The lamp looks thoroughly cared for and modern, set within a calm Scandinavian dorm room interior with subtle neutral tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2HzckYAiepr2KSy0zMwDvsszEQ8a7mlsjNOwJD49de9y4EN_H_CuGFPvuInbRwoBPx1lcKLh91Y_Yxq5zrtEcxn52uMBSiCt5fSTfu64OgFos-rRDxq1n8VhfDWMQWrRtttZ5REKXgiEVZQakOvDBy16Ui1uFo3ADFS6c56q9qLFiVJtKPCI7BrXxC2FjxYTAcvslzb5Ko_QJHRcQb-iYmIw9joj3Z5WN5w_yWVqRgAyypRGO1sA">
+<button class="absolute top-2 right-2 w-8 h-8 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center text-outline hover:text-primary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="p-3 flex flex-col gap-1.5 flex-1 justify-between">
+<div>
+<span class="inline-block bg-secondary-container text-primary-container text-label-sm font-label-sm px-2 py-0.5 rounded-md mb-1">
+                  Sangat Baik
+                </span>
+<h3 class="text-body-md font-body-md font-semibold text-on-surface line-clamp-1 leading-snug">
+                  Lampu Meja Belajar LED
+                </h3>
+<p class="text-body-sm font-body-sm text-outline flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[13px]">location_on</span>
+                  Asrama ITK
+                </p>
+</div>
+<p class="text-price-lg font-price-lg text-primary-container pt-1">
+                Rp45.000
+              </p>
+</div>
+</article>
+<!-- Product Card 4 -->
+<article class="bg-surface-container-lowest border border-outline-variant/50 rounded-2xl overflow-hidden flex flex-col group active:scale-[0.99] transition-transform duration-150">
+<div class="relative w-full aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A practical four-tier lightweight portable shoe rack assembled neatly beside a bright clean apartment entryway. The structure features clean lines with stainless steel tubes and charcoal connectors against a crisp off-white wall. Bright natural daylight highlights the pristine secondhand condition with honest, quiet utility." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlZJCAVFJ8A0a72uzNDyOh8jgof1icEy2jCZYocgXjleTy3JSWD2RKmLqa5Ky61jaMliCYxDi15F7ZThOIN-z5zkRaY0UvAhai1bUKp7WWcXxBK_KnpLRoBa3cFxJui9PRefrB7P8yC-wNehy2ameuD8kiz-XCZ1v00M3CwoP6DVTUMA-Ti6JlbKbX0vpIeYXeCC6-gU8BNEo0rVpyH9WkacwjtrkjAgi8lJ_72xy1dAftWrY2PT8">
+<button class="absolute top-2 right-2 w-8 h-8 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm flex items-center justify-center text-outline hover:text-primary-container transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+</div>
+<div class="p-3 flex flex-col gap-1.5 flex-1 justify-between">
+<div>
+<span class="inline-block bg-secondary-container text-primary-container text-label-sm font-label-sm px-2 py-0.5 rounded-md mb-1">
+                  Baik
+                </span>
+<h3 class="text-body-md font-body-md font-semibold text-on-surface line-clamp-1 leading-snug">
+                  Rak Sepatu Portable 4 Susun
+                </h3>
+<p class="text-body-sm font-body-sm text-outline flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[13px]">location_on</span>
+                  Kos KM 15 Balikpapan
+                </p>
+</div>
+<p class="text-price-lg font-price-lg text-primary-container pt-1">
+                Rp35.000
+              </p>
+</div>
+</article>
+</div>
+</section>
+</div>
+<!-- Fixed Bottom Navigation Bar (Shared Component Execution) -->
+<nav class="bg-surface/90 dark:bg-inverse-surface/90 backdrop-blur-md docked full-width bottom-0 fixed bottom-0 left-0 right-0 w-full z-50 flex justify-around items-center px-2 py-2 max-w-md mx-auto">
+<!-- Beranda (Active Tab) -->
+<a class="flex flex-col items-center justify-center text-primary-container dark:text-on-primary-container font-semibold transition-colors duration-150 active:scale-95 py-1 px-3" href="#">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-label-sm font-label-sm mt-0.5">Beranda</span>
+</a>
+<!-- Jelajahi -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant font-medium transition-colors duration-150 hover:text-primary active:scale-95 py-1 px-3" href="#">
+<span class="material-symbols-outlined text-[24px]">search</span>
+<span class="text-label-sm font-label-sm mt-0.5">Jelajahi</span>
+</a>
+<!-- Jual -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant font-medium transition-colors duration-150 hover:text-primary active:scale-95 py-1 px-3" href="#">
+<span class="material-symbols-outlined text-[24px]">add_circle</span>
+<span class="text-label-sm font-label-sm mt-0.5">Jual</span>
+</a>
+<!-- Chat -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant font-medium transition-colors duration-150 hover:text-primary active:scale-95 py-1 px-3" href="#">
+<span class="material-symbols-outlined text-[24px]">chat_bubble</span>
+<span class="text-label-sm font-label-sm mt-0.5">Chat</span>
+</a>
+<!-- Profil -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant font-medium transition-colors duration-150 hover:text-primary active:scale-95 py-1 px-3" href="#">
+<span class="material-symbols-outlined text-[24px]">person</span>
+<span class="text-label-sm font-label-sm mt-0.5">Profil</span>
+</a>
+</nav>
+</main>
+</body></html>

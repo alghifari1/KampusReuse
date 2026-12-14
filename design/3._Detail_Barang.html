@@ -1,0 +1,314 @@
+<!DOCTYPE html><html class="light" lang="id" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Detail Barang - KampusReuse</title>
+<!-- Google Fonts: Plus Jakarta Sans -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols Outlined -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error-container": "#93000a",
+            "primary-fixed": "#b5efd2",
+            "on-tertiary-container": "#bac9bf",
+            "inverse-on-surface": "#eff2eb",
+            "on-primary-fixed-variant": "#16503b",
+            "primary-container": "#245c46",
+            "surface-variant": "#e0e3dd",
+            "inverse-surface": "#2d312d",
+            "on-surface": "#191d19",
+            "on-secondary-container": "#5e6661",
+            "surface-container-highest": "#e0e3dd",
+            "tertiary": "#313e36",
+            "tertiary-fixed": "#d7e6db",
+            "on-secondary": "#ffffff",
+            "on-secondary-fixed": "#151d19",
+            "outline-variant": "#c0c9c2",
+            "on-primary-fixed": "#002115",
+            "tertiary-fixed-dim": "#bbcabf",
+            "secondary-container": "#dce5de",
+            "on-tertiary": "#ffffff",
+            "primary": "#044430",
+            "on-background": "#191d19",
+            "surface-container-high": "#e6e9e3",
+            "secondary-fixed": "#dce5de",
+            "surface-bright": "#f7faf4",
+            "on-primary-container": "#99d2b6",
+            "background": "#f7faf4",
+            "on-tertiary-fixed-variant": "#3c4a42",
+            "surface-dim": "#d8dbd5",
+            "on-surface-variant": "#404944",
+            "inverse-primary": "#99d3b7",
+            "tertiary-container": "#48554d",
+            "on-tertiary-fixed": "#121e18",
+            "error": "#ba1a1a",
+            "primary-fixed-dim": "#99d3b7",
+            "secondary": "#58605b",
+            "on-primary": "#ffffff",
+            "secondary-fixed-dim": "#c0c9c2",
+            "on-secondary-fixed-variant": "#404944",
+            "surface-tint": "#316852",
+            "on-error": "#ffffff",
+            "surface-container": "#ecefe8",
+            "error-container": "#ffdad6",
+            "surface-container-lowest": "#ffffff",
+            "outline": "#707973",
+            "surface-container-low": "#f2f5ee",
+            "surface": "#f7faf4"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.5rem",
+            "margin": "1.25rem",
+            "space-lg": "1.5rem",
+            "space-2xl": "3rem",
+            "space-md": "1rem",
+            "space-xl": "2rem",
+            "space-sm": "0.75rem",
+            "space-2xs": "0.25rem",
+            "gutter": "1rem"
+          },
+          "fontFamily": {
+            "body-lg": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "display": ["Plus Jakarta Sans"],
+            "price-lg": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "headline-lg": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "21px", "fontWeight": "400" }],
+            "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "display": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "price-lg": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "headline-sm": ["17px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased min-h-screen flex justify-center selection:bg-secondary-container selection:text-primary">
+<!-- Mobile Viewport Canvas (390px / max-w-md) -->
+<main class="w-full max-w-md bg-surface min-h-screen relative flex flex-col pb-28 shadow-sm">
+<!-- Top Navigation Bar (Task-focused Detail Screen: Back, Page Title, Favorite) -->
+<header class="sticky top-0 z-40 bg-surface/90 backdrop-blur-md">
+<div class="flex justify-between items-center w-full px-5 h-14">
+<!-- Back Navigation Button -->
+<button aria-label="Kembali" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface hover:text-primary transition-colors duration-150 active:scale-95" type="button">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+</button>
+<!-- Page Headline -->
+<h1 class="text-headline-sm font-headline-sm font-bold text-primary tracking-tight">Detail Barang</h1>
+<!-- Favorite Button -->
+<button aria-label="Simpan ke favorit" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors duration-150 active:scale-95" id="fav-btn" onclick="toggleFavorite()" type="button">
+<span class="material-symbols-outlined text-[22px]" id="fav-icon">favorite_border</span>
+</button>
+</div>
+</header>
+<!-- Scrollable Content Flow -->
+<div class="flex-1 flex flex-col">
+<!-- Gallery Showcase Container -->
+<section class="relative w-full px-5 pt-1 pb-4">
+<div class="relative w-full aspect-square rounded-2xl overflow-hidden bg-surface-container-lowest border border-surface-variant/50 flex items-center justify-center shadow-[0_4px_16px_rgba(36,92,70,0.04)]">
+<img class="w-full h-full object-cover" data-alt="A clean, top-down and angled studio product photograph of a black and white Casio Scientific Calculator fx-991EX ClassWiz resting on a pale birch wood surface in bright Scandinavian natural daylight. The calculator display screen is pristine and clear with mathematical formulas visible, accompanied by its textured hard cover lying neatly beside it. The atmosphere is minimalist, quiet, and academic with soft shadows and calm natural tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8DqJ4FJVOVUBarkY_KPUyRKUb6C8wRZdRqeT9txjMGa9f6nJXzwHOA0IZuVpJXuMrzWpO6lxjpzBi2Yj_wt4UY09yUTbGJx9aWFCuB0kCHN4XclECVU8Zq7RXWHf1IaofvFR3fBbr5MIlfWaS5VlWeskKukt7bHHWjItKxg3PFhTTjyDjUSdCTR2Yf2qg4pVbuEdmt4r6muawEhDjGnLEloypkxiUfE4pXVmoj1JhN8ijQvfN31I">
+<!-- Verified Condition Watermark / Tag -->
+<div class="absolute top-3.5 left-3.5 bg-surface-container-lowest/90 backdrop-blur-sm px-2.5 py-1 rounded-full flex items-center gap-1 border border-surface-variant/60">
+<span class="material-symbols-outlined text-[14px] text-primary" style="font-variation-settings: &quot;FILL&quot; 1;">verified</span>
+<span class="text-label-sm font-label-sm text-primary">Inspeksi Kampus</span>
+</div>
+<!-- Pagination Indicator Capsule -->
+<div class="absolute bottom-3.5 right-3.5 bg-inverse-surface/75 backdrop-blur-md px-3 py-1 rounded-full flex items-center gap-1.5 shadow-sm">
+<span class="text-[11px] font-semibold text-inverse-on-surface tracking-wider font-label-sm">1 / 3</span>
+</div>
+<!-- Carousel Dots Overlay -->
+<div class="absolute bottom-3.5 left-1/2 -translate-x-1/2 flex items-center space-x-1.5">
+<span class="w-5 h-1.5 rounded-full bg-primary-container"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-surface-variant"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-surface-variant"></span>
+</div>
+</div>
+</section>
+<!-- Main Product Identity & Pricing -->
+<section class="px-5 pb-5">
+<div class="flex items-center justify-between gap-3 mb-2">
+<!-- Price Display -->
+<div class="flex items-baseline gap-1">
+<span class="text-display font-display text-primary tracking-tight font-bold">Rp150.000</span>
+</div>
+<!-- Condition Badge -->
+<div class="inline-flex items-center px-3 py-1 rounded-md bg-secondary-container text-primary text-label-md font-label-md">
+<span class="w-1.5 h-1.5 rounded-full bg-primary mr-1.5"></span>
+            Kondisi baik
+          </div>
+</div>
+<!-- Product Title -->
+<h2 class="text-headline-md font-headline-md font-bold text-on-surface leading-tight tracking-tight mb-2">
+          Casio Scientific Calculator fx-991EX ClassWiz
+        </h2>
+<!-- Metadata pill row -->
+<div class="flex flex-wrap items-center gap-2 text-body-sm font-body-sm text-on-surface-variant">
+<span class="flex items-center gap-1 bg-surface-container-low px-2.5 py-1 rounded-lg">
+<span class="material-symbols-outlined text-[15px] text-secondary">schedule</span>
+            Diunggah 2 jam lalu
+          </span>
+<span class="flex items-center gap-1 bg-surface-container-low px-2.5 py-1 rounded-lg">
+<span class="material-symbols-outlined text-[15px] text-secondary">visibility</span>
+            48 dilihat
+          </span>
+</div>
+</section>
+<!-- Divider line -->
+<div class="h-px bg-surface-variant/70 mx-5 my-1"></div>
+<!-- Verified Student Seller Card (Academic Warmth & Trust) -->
+<section class="px-5 py-4">
+<h3 class="text-label-sm font-label-sm uppercase tracking-wider text-secondary mb-3">Informasi Penjual</h3>
+<div class="p-3.5 rounded-2xl bg-surface-container-lowest border border-surface-variant/60 shadow-[0_4px_16px_rgba(36,92,70,0.03)] flex items-center justify-between">
+<div class="flex items-center gap-3">
+<!-- Student Avatar -->
+<div class="relative">
+<img class="w-12 h-12 rounded-full object-cover border border-surface-variant/80" data-alt="Close-up portrait of an Indonesian university engineering male student smiling friendly, wearing a subtle dark green jacket in natural morning daylight with soft university campus architecture blurred in the background. Bright, trustworthy, authentic, modern academic aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLz9mG7JvaggKyB_Tk442H0HtzSbCzaUdrro0FUImYjotoFmR-DvJoI-rcnKmumAQtuRciaZlR0rPNGIg0LzoTQd_2yNjWRoLBDZi0Fu3EwHq8Tg2rRNqc5lxuUcL-UrETfpQ7CNT7LrT5k_CYbh4Xz5_iVVX6sE5xIvHNtzrP05JIp9Y5EEcvi5LeWkL50YqSKL8gx9Xb7iJfuJoJZu4WN7mzsMq3xqjTh9Ar_nAiEpvzPU_yggE3SPhpmhf7CjmqGSvA58xR-9Cq">
+<!-- Small Badge Icon -->
+<span class="absolute -bottom-0.5 -right-0.5 w-4 h-4 rounded-full bg-primary-container text-surface flex items-center justify-center">
+<span class="material-symbols-outlined text-[10px]" style="font-variation-settings: &quot;FILL&quot; 1;">check</span>
+</span>
+</div>
+<!-- Seller Details -->
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="text-body-md font-body-md font-bold text-on-surface">Imam Fadilah Al Ghifari</span>
+</div>
+<div class="inline-flex items-center gap-1 text-[11px] text-primary font-semibold tracking-wide font-label-sm">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: &quot;FILL&quot; 1;">verified_user</span>
+                Mahasiswa Terverifikasi
+              </div>
+<span class="text-body-sm font-body-sm text-secondary">Teknik Sipil 2024 - ITK</span>
+</div>
+</div>
+<!-- Quick Seller Rating/Action Pill -->
+<div class="flex flex-col items-end pl-2">
+<div class="flex items-center gap-0.5 text-primary text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="font-bold">4.9</span>
+</div>
+<span class="text-[11px] text-outline font-label-sm">8 transaksi</span>
+</div>
+</div>
+</section>
+<!-- Campus Location Info Card (Bento Style) -->
+<section class="px-5 py-2">
+<div class="p-4 rounded-2xl bg-surface-container-low border border-surface-variant/50 flex items-start gap-3">
+<div class="w-9 h-9 rounded-xl bg-surface-container-lowest flex items-center justify-center text-primary shadow-xs shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &quot;FILL&quot; 1;">location_on</span>
+</div>
+<div class="flex flex-col flex-1">
+<span class="text-label-md font-label-md text-on-surface font-semibold">Lokasi Transaksi / COD</span>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-0.5 leading-relaxed">
+              Area Kampus ITK (Bisa COD di Gedung Rektorat atau Kantin)
+            </p>
+<div class="flex items-center gap-2 mt-2">
+<span class="inline-flex items-center text-[11px] text-primary font-medium bg-surface-container-lowest px-2 py-0.5 rounded-md border border-surface-variant/60">
+                Aman &amp; Tanpa Ongkir
+              </span>
+</div>
+</div>
+</div>
+</section>
+<!-- Description Section -->
+<section class="px-5 pt-4 pb-6">
+<h3 class="text-headline-sm font-headline-sm font-bold text-on-surface mb-2.5">Deskripsi Produk</h3>
+<p class="text-body-md font-body-md text-on-surface-variant leading-relaxed text-justify">
+          Dijual kalkulator saintifik bekas pemakaian praktikum semester 1-3. Fungsi tombol 100% normal, layar jernih tanpa cacat, baterai masih sangat awet. Lengkap dengan sliding case cover aslinya. Alasan jual: sudah lulus mata kuliah kalkulus &amp; fisika dasar.
+        </p>
+<!-- Specifications Spec Mini-Bento Grid -->
+<div class="grid grid-cols-2 gap-2.5 mt-4">
+<div class="p-3 rounded-xl bg-surface-container-lowest border border-surface-variant/60 flex flex-col">
+<span class="text-label-sm font-label-sm text-secondary">Kelengkapan</span>
+<span class="text-body-sm font-body-sm font-semibold text-on-surface mt-0.5">Unit + Sliding Case</span>
+</div>
+<div class="p-3 rounded-xl bg-surface-container-lowest border border-surface-variant/60 flex flex-col">
+<span class="text-label-sm font-label-sm text-secondary">Garansi Kampus</span>
+<span class="text-body-sm font-body-sm font-semibold text-primary mt-0.5">Cek Fisik saat COD</span>
+</div>
+</div>
+</section>
+</div>
+<!-- Bottom Sticky Action Bar (Generous Padding, High Usability) -->
+<div class="fixed bottom-0 left-0 right-0 w-full max-w-md mx-auto z-50 bg-surface/95 backdrop-blur-md px-5 py-3.5 border-t border-surface-variant/70 shadow-[0_-4px_20px_rgba(0,0,0,0.03)]">
+<div class="flex items-center gap-3">
+<!-- Button 1: Chat Penjual (Ghost/Secondary Outline) -->
+<button class="flex-1 h-12 px-4 rounded-xl border border-primary-container text-primary-container font-headline-sm text-body-md font-semibold flex items-center justify-center gap-2 hover:bg-secondary-container/40 active:scale-[0.98] transition-all duration-150" onclick="handleChat()" type="button">
+<span class="material-symbols-outlined text-[20px]">chat_bubble</span>
+<span class="">Chat Penjual</span>
+</button>
+<!-- Button 2: Ajukan Pembelian (Primary Forest Green #245C46) -->
+<button class="flex-1 h-12 px-4 rounded-xl bg-primary-container text-on-primary font-headline-sm text-body-md font-semibold flex items-center justify-center gap-1.5 shadow-sm hover:opacity-95 active:scale-[0.98] transition-all duration-150" onclick="handleBuy()" type="button">
+<span class="material-symbols-outlined text-[19px]">shopping_bag</span>
+<span class="">Ajukan Pembelian</span>
+</button>
+</div>
+</div>
+</main>
+<!-- Interactive Micro-Interactions -->
+<script>
+    let isFavorited = false;
+    function toggleFavorite() {
+      isFavorited = !isFavorited;
+      const icon = document.getElementById('fav-icon');
+      if (isFavorited) {
+        icon.textContent = 'favorite';
+        icon.classList.remove('text-on-surface-variant');
+        icon.classList.add('text-error');
+        icon.style.fontVariationSettings = "'FILL' 1";
+      } else {
+        icon.textContent = 'favorite_border';
+        icon.classList.remove('text-error');
+        icon.classList.add('text-on-surface-variant');
+        icon.style.fontVariationSettings = "'FILL' 0";
+      }
+    }
+
+    function handleChat() {
+      // Micro interaction feedback
+      const btn = event.currentTarget;
+      btn.classList.add('bg-secondary-container');
+      setTimeout(() => btn.classList.remove('bg-secondary-container'), 200);
+    }
+
+    function handleBuy() {
+      const btn = event.currentTarget;
+      btn.classList.add('opacity-80');
+      setTimeout(() => btn.classList.remove('opacity-80'), 200);
+    }
+  </script>
+
+
+</body></html>

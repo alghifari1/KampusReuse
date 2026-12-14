@@ -1,0 +1,402 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private ITK student profile information including PII.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 120
+        },
+        "department": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "batch": {
+          "type": "string",
+          "maxLength": 16
+        },
+        "whatsapp": {
+          "type": "string",
+          "maxLength": 24
+        },
+        "photoUrl": {
+          "type": "string",
+          "maxLength": 600
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "name", "email", "department", "createdAt", "updatedAt"]
+    },
+    "Listing": {
+      "title": "Listing",
+      "description": "Secondhand campus marketplace item posted by an ITK student.",
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 120
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "Buku Kuliah",
+            "Alat Akademik",
+            "Perlengkapan Kos",
+            "Elektronik",
+            "Mobilitas",
+            "Lainnya"
+          ],
+          "maxLength": 40
+        },
+        "price": {
+          "type": "number"
+        },
+        "priceNote": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "condition": {
+          "type": "string",
+          "enum": [
+            "Seperti Baru",
+            "Sangat Baik",
+            "Kondisi baik",
+            "Baik",
+            "Ada Kekurangan"
+          ],
+          "maxLength": 30
+        },
+        "location": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "description": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 1500
+        },
+        "completeness": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "warrantyNote": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "images": {
+          "type": "array"
+        },
+        "sellerId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "sellerName": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "sellerDepartment": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "sellerAvatar": {
+          "type": "string",
+          "maxLength": 600
+        },
+        "sellerRating": {
+          "type": "number"
+        },
+        "sellerTransactions": {
+          "type": "number"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["available", "reserved", "sold"],
+          "maxLength": 20
+        },
+        "viewsCount": {
+          "type": "number"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "title",
+        "category",
+        "price",
+        "condition",
+        "location",
+        "description",
+        "images",
+        "sellerId",
+        "sellerName",
+        "sellerDepartment",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Favorite": {
+      "title": "Favorite",
+      "description": "Saved wishlist item reference owned by a user.",
+      "type": "object",
+      "properties": {
+        "listingId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "userId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["listingId", "userId", "createdAt"]
+    },
+    "ChatThread": {
+      "title": "ChatThread",
+      "description": "Direct buyer-seller negotiation thread for a specific campus listing.",
+      "type": "object",
+      "properties": {
+        "listingId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "listingTitle": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "listingPrice": {
+          "type": "number"
+        },
+        "listingImage": {
+          "type": "string",
+          "maxLength": 120000
+        },
+        "listingStatus": {
+          "type": "string",
+          "enum": ["Tersedia", "Dipesan", "Terjual"],
+          "maxLength": 20
+        },
+        "buyerId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "buyerName": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "sellerId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "sellerName": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "sellerDepartment": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "sellerAvatar": {
+          "type": "string",
+          "maxLength": 600
+        },
+        "lastMessage": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "lastMessageAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "listingId",
+        "listingTitle",
+        "listingPrice",
+        "listingStatus",
+        "buyerId",
+        "buyerName",
+        "sellerId",
+        "sellerName",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ChatMessage": {
+      "title": "ChatMessage",
+      "description": "Single message inside a buyer-seller chat thread.",
+      "type": "object",
+      "properties": {
+        "senderId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["senderId", "text", "createdAt"]
+    },
+    "PurchaseOrder": {
+      "title": "PurchaseOrder",
+      "description": "COD purchase proposal submitted by a buyer to a seller.",
+      "type": "object",
+      "properties": {
+        "listingId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "listingTitle": {
+          "type": "string",
+          "maxLength": 120
+        },
+        "listingPrice": {
+          "type": "number"
+        },
+        "listingImage": {
+          "type": "string",
+          "maxLength": 120000
+        },
+        "buyerId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "buyerName": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "sellerId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "sellerName": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "meetupLocation": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 120
+        },
+        "meetupTime": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 60
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "status": {
+          "type": "string",
+          "enum": ["pending", "accepted", "completed", "cancelled"],
+          "maxLength": 20
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "listingId",
+        "listingTitle",
+        "listingPrice",
+        "buyerId",
+        "buyerName",
+        "sellerId",
+        "sellerName",
+        "meetupLocation",
+        "meetupTime",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private student profile documents (PII isolated to owner)."
+    },
+    "/users/{userId}/favorites/{listingId}": {
+      "schema": { "$ref": "#/entities/Favorite" },
+      "description": "Saved favorite listing references per student."
+    },
+    "/listings/{listingId}": {
+      "schema": { "$ref": "#/entities/Listing" },
+      "description": "Public campus marketplace listings."
+    },
+    "/chats/{chatId}": {
+      "schema": { "$ref": "#/entities/ChatThread" },
+      "description": "Buyer-seller chat threads."
+    },
+    "/chats/{chatId}/messages/{messageId}": {
+      "schema": { "$ref": "#/entities/ChatMessage" },
+      "description": "Messages belonging to a chat thread."
+    },
+    "/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/PurchaseOrder" },
+      "description": "COD campus purchase proposals."
+    }
+  }
+}

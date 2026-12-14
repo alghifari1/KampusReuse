@@ -1,0 +1,378 @@
+<!DOCTYPE html><html class="light" lang="id"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Jelajahi Barang — KampusReuse</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error-container": "#93000a",
+            "primary-fixed": "#b5efd2",
+            "on-tertiary-container": "#bac9bf",
+            "inverse-on-surface": "#eff2eb",
+            "on-primary-fixed-variant": "#16503b",
+            "primary-container": "#245c46",
+            "surface-variant": "#e0e3dd",
+            "inverse-surface": "#2d312d",
+            "on-surface": "#191d19",
+            "on-secondary-container": "#5e6661",
+            "surface-container-highest": "#e0e3dd",
+            "tertiary": "#313e36",
+            "tertiary-fixed": "#d7e6db",
+            "on-secondary": "#ffffff",
+            "on-secondary-fixed": "#151d19",
+            "outline-variant": "#c0c9c2",
+            "on-primary-fixed": "#002115",
+            "tertiary-fixed-dim": "#bbcabf",
+            "secondary-container": "#dce5de",
+            "on-tertiary": "#ffffff",
+            "primary": "#044430",
+            "on-background": "#191d19",
+            "surface-container-high": "#e6e9e3",
+            "secondary-fixed": "#dce5de",
+            "surface-bright": "#f7faf4",
+            "on-primary-container": "#99d2b6",
+            "background": "#f7faf4",
+            "on-tertiary-fixed-variant": "#3c4a42",
+            "surface-dim": "#d8dbd5",
+            "on-surface-variant": "#404944",
+            "inverse-primary": "#99d3b7",
+            "tertiary-container": "#48554d",
+            "on-tertiary-fixed": "#121e18",
+            "error": "#ba1a1a",
+            "primary-fixed-dim": "#99d3b7",
+            "secondary": "#58605b",
+            "on-primary": "#ffffff",
+            "secondary-fixed-dim": "#c0c9c2",
+            "on-secondary-fixed-variant": "#404944",
+            "surface-tint": "#316852",
+            "on-error": "#ffffff",
+            "surface-container": "#ecefe8",
+            "error-container": "#ffdad6",
+            "surface-container-lowest": "#ffffff",
+            "outline": "#707973",
+            "surface-container-low": "#f2f5ee",
+            "surface": "#f7faf4"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.5rem",
+            "margin": "1.25rem",
+            "space-lg": "1.5rem",
+            "space-2xl": "3rem",
+            "space-md": "1rem",
+            "space-xl": "2rem",
+            "space-sm": "0.75rem",
+            "space-2xs": "0.25rem",
+            "gutter": "1rem"
+          },
+          "fontFamily": {
+            "body-lg": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "display": ["Plus Jakarta Sans"],
+            "price-lg": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "headline-lg": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "21px", "fontWeight": "400" }],
+            "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "display": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "price-lg": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "headline-sm": ["17px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .material-symbols-outlined.fill-icon {
+      font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface antialiased font-body-md selection:bg-secondary-container">
+<!-- Mobile Viewport Shell Enclosure -->
+<div class="min-h-screen flex flex-col justify-between max-w-md mx-auto bg-background relative shadow-sm border-x border-surface-variant">
+<!-- Top Sticky Shell Container -->
+<header class="sticky top-0 z-40 bg-surface/90 backdrop-blur-md">
+<!-- Shared TopAppBar Execution -->
+<div class="flex justify-between items-center w-full px-5 h-14 max-w-md mx-auto">
+<button aria-label="Kembali" class="w-9 h-9 flex items-center justify-center rounded-xl text-primary hover:text-primary transition-colors duration-150 active:scale-95" type="button">
+<span class="material-symbols-outlined text-[22px]">arrow_back</span>
+</button>
+<span class="text-headline-md font-headline-md font-bold text-primary tracking-tight">KampusReuse</span>
+<button aria-label="Notifikasi" class="w-9 h-9 flex items-center justify-center rounded-xl text-primary hover:text-primary transition-colors duration-150 active:scale-95 relative" type="button">
+<span class="material-symbols-outlined text-[22px]">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-primary-container ring-2 ring-surface"></span>
+</button>
+</div>
+<!-- Focused Discovery Search & Filter Input Bar -->
+<div class="px-5 pb-3 pt-1">
+<div class="flex items-center gap-2">
+<div class="relative flex-1 flex items-center bg-surface-container-lowest rounded-xl border border-outline-variant/60 shadow-[0_2px_8px_rgba(36,92,70,0.03)] focus-within:border-primary-container focus-within:ring-1 focus-within:ring-primary-container transition-all">
+<span class="material-symbols-outlined text-outline ml-3.5 text-[20px] select-none">search</span>
+<input class="w-full bg-transparent border-0 py-2.5 pl-2.5 pr-9 text-body-md font-body-md text-on-surface placeholder:text-outline focus:ring-0 focus:outline-none" placeholder="Cari buku teknik, helm, kalkulator..." type="text" value="Kalkulator">
+<button aria-label="Hapus pencarian" class="absolute right-2.5 text-outline hover:text-on-surface transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<button aria-label="Filter lanjutan" class="h-11 w-11 flex items-center justify-center rounded-xl bg-surface-container-lowest border border-outline-variant/60 text-primary-container active:scale-95 transition-transform shadow-[0_2px_8px_rgba(36,92,70,0.03)]" type="button">
+<span class="material-symbols-outlined text-[20px]">tune</span>
+</button>
+</div>
+</div>
+<!-- Scrollable Filter & Sort Controls Row -->
+<div class="w-full overflow-x-auto no-scrollbar px-5 pb-3 flex items-center gap-2">
+<!-- Sort Dropdown Pill -->
+<button class="flex-shrink-0 inline-flex items-center gap-1.5 h-8 px-3 rounded-full bg-surface-container-lowest border border-outline-variant/80 text-on-surface text-label-md font-label-md shadow-[0_1px_4px_rgba(0,0,0,0.02)] active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px] text-primary-container">swap_vert</span>
+<span>Terbaru</span>
+<span class="material-symbols-outlined text-[16px] text-outline">arrow_drop_down</span>
+</button>
+<!-- Kategori Active Chip -->
+<div class="flex-shrink-0 inline-flex items-center gap-1 h-8 px-3 rounded-full bg-primary-container text-white text-label-md font-label-md shadow-sm">
+<span>Kategori: Semua</span>
+</div>
+<!-- Harga Pill -->
+<button class="flex-shrink-0 inline-flex items-center gap-1.5 h-8 px-3 rounded-full bg-surface-container-lowest border border-outline-variant/80 text-on-surface text-label-md font-label-md hover:border-primary-container active:scale-95 transition-all" type="button">
+<span>Harga: &lt; Rp200rb</span>
+<span class="material-symbols-outlined text-[14px] text-outline">close</span>
+</button>
+<!-- Kondisi Pill -->
+<button class="flex-shrink-0 inline-flex items-center gap-1.5 h-8 px-3 rounded-full bg-surface-container-lowest border border-outline-variant/80 text-on-surface text-label-md font-label-md hover:border-primary-container active:scale-95 transition-all" type="button">
+<span>Kondisi: Baik</span>
+<span class="material-symbols-outlined text-[14px] text-outline">close</span>
+</button>
+<!-- Lokasi ITK Pill -->
+<button class="flex-shrink-0 inline-flex items-center gap-1.5 h-8 px-3 rounded-full bg-surface-container-lowest border border-outline-variant/80 text-on-surface text-label-md font-label-md hover:border-primary-container active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-[15px] text-primary-container">pin_drop</span>
+<span>Lokasi: Kampus ITK</span>
+<span class="material-symbols-outlined text-[14px] text-outline">close</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 px-5 pt-3 pb-24">
+<!-- Result Count Bar & Quick Campus Scope Indicator -->
+<div class="flex items-center justify-between pb-3">
+<div class="flex items-center gap-1.5">
+<p class="text-body-sm font-body-sm text-secondary font-medium">Menampilkan <span class="font-bold text-on-surface">12 barang</span></p>
+<span class="inline-block w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="text-label-sm font-label-sm text-primary-container bg-secondary-container/60 px-2 py-0.5 rounded-full">Institut Teknologi Kalimantan</span>
+</div>
+<button class="text-label-sm font-label-sm text-secondary hover:text-primary-container underline decoration-outline-variant underline-offset-2" type="button">
+          Reset Filter
+        </button>
+</div>
+<!-- 2-Column Marketplace Product Grid -->
+<div class="grid grid-cols-2 gap-3.5">
+<!-- Product Card 1 -->
+<article class="group bg-surface-container-lowest rounded-2xl border border-surface-variant overflow-hidden flex flex-col justify-between shadow-[0_4px_16px_rgba(36,92,70,0.03)] hover:border-outline-variant transition-all">
+<div class="relative w-full aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A clean top-down photograph of a Casio scientific calculator resting on a pale birch wood student desk next to neatly lined engineering graph paper. The image is bathed in crisp, natural Nordic daylight with gentle soft shadows, emphasizing pristine campus utility and a calm, deliberate aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJi0kdRq8pmaKsyNWIPTY2qUROnm5bM5E2dKxDN_0pYBGeBOJwjplyUmZR0LdNdiSuwAKpb5LnVGziSNaHXpv6MiVOWTAn2dXocjAmCIviP2yLC1tY_w9YhTHc56WEoKn7dr-dcDrCK2TO6pcdWLIAdD1Lhkz8Eml7eUwt41mlntcIsRUwcnYkxR5h9uZfRMFdKwEXtGrVDIRs1dl-RtZMeN4_ET-ZAT_P2r6xMug6ZkkqoWyTTI0">
+<button aria-label="Simpan ke favorit" class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center text-secondary hover:text-error transition-colors shadow-sm active:scale-90" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="absolute bottom-2 left-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded-md bg-secondary-container/90 text-primary-container text-label-sm font-label-sm backdrop-blur-xs font-semibold">
+                Kondisi baik
+              </span>
+</div>
+</div>
+<div class="p-3 flex flex-col flex-1 justify-between gap-2">
+<div>
+<h2 class="text-body-md font-body-md font-semibold text-on-surface line-clamp-2 leading-snug group-hover:text-primary-container transition-colors">
+                Casio Scientific Calculator fx-991ID
+              </h2>
+<div class="flex items-center gap-1 mt-1 text-secondary">
+<span class="material-symbols-outlined text-[14px] text-outline">location_on</span>
+<span class="text-body-sm font-body-sm truncate text-secondary">Perpustakaan ITK</span>
+</div>
+</div>
+<div class="pt-1 flex items-baseline justify-between border-t border-surface-variant/40">
+<p class="text-price-lg font-price-lg text-primary-container">Rp150.000</p>
+<span class="text-label-sm font-label-sm text-outline">Nego tipis</span>
+</div>
+</div>
+</article>
+<!-- Product Card 2 -->
+<article class="group bg-surface-container-lowest rounded-2xl border border-surface-variant overflow-hidden flex flex-col justify-between shadow-[0_4px_16px_rgba(36,92,70,0.03)] hover:border-outline-variant transition-all">
+<div class="relative w-full aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="An authentic, high-clarity studio still life of a compact Citizen desktop calculator placed beside a minimalist ceramic pen holder. The composition utilizes calm daylight illumination, warm off-white tones, and muted forest green accents that evoke a dependable academic secondhand marketplace." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjgT4lez_Qy8T70SLEGbk36d43xog6IIdI5sfRjHDsRRwmd5w6HG1yB-KoKBsOmg8djHTJzSfOrb3yEdkhonT1xBashQIFQyR7rGQpGvC5sNX3VKBqVUYg9w_GXoLGhz2scehQNmliHQ0Xy35-86TBJ9Mg0zawONdzwzh8xKQwxvci5J4MPUb-iU-eh-rZfCGorUhFBUNN7ZEjPW5UVcI3dUTksKA8x8jae2fZMvqD8Mgu1H4VhUw">
+<button aria-label="Simpan ke favorit" class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center text-secondary hover:text-error transition-colors shadow-sm active:scale-90" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="absolute bottom-2 left-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded-md bg-secondary-container/90 text-primary-container text-label-sm font-label-sm backdrop-blur-xs font-semibold">
+                Baik
+              </span>
+</div>
+</div>
+<div class="p-3 flex flex-col flex-1 justify-between gap-2">
+<div>
+<h2 class="text-body-md font-body-md font-semibold text-on-surface line-clamp-2 leading-snug group-hover:text-primary-container transition-colors">
+                Kalkulator Citizen SDC-868L
+              </h2>
+<div class="flex items-center gap-1 mt-1 text-secondary">
+<span class="material-symbols-outlined text-[14px] text-outline">location_on</span>
+<span class="text-body-sm font-body-sm truncate text-secondary">Jurusan Mesin</span>
+</div>
+</div>
+<div class="pt-1 flex items-baseline justify-between border-t border-surface-variant/40">
+<p class="text-price-lg font-price-lg text-primary-container">Rp40.000</p>
+<span class="text-label-sm font-label-sm text-outline">Pas</span>
+</div>
+</div>
+</article>
+<!-- Product Card 3 -->
+<article class="group bg-surface-container-lowest rounded-2xl border border-surface-variant overflow-hidden flex flex-col justify-between shadow-[0_4px_16px_rgba(36,92,70,0.03)] hover:border-outline-variant transition-all">
+<div class="relative w-full aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A modern graphing calculator TI-84 Plus displayed against an understated textured background of pale sage paper and subtle architectural drafting sketches. Diffused window sunlight highlights the intact screen and neat buttons in an uncluttered Scandinavian academic style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiWlCmH_0T38BedX5W11QCjNPIKcI4k4ZuVx_S3_yVUslPecrAcsU8Wpm47cYL9-wjSj0u35QpT1kPyCqX3LsZVOfSTN1LrDfDP9YfvWUqb4lMMIDwBPjub8ShVwBOV_ekVCp4XFizZKN-Ud3jaojeVxspAbc6e84ZPJtNmuzPbCmVF3W-VqLJTZqE-umJy_Ds_CRYxAqRKQI5bmZ3hdc_4MSIef1gx8jFs9MKyzwwOzel6NzsmhI">
+<button aria-label="Simpan ke favorit" class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center text-secondary hover:text-error transition-colors shadow-sm active:scale-90" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="absolute bottom-2 left-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded-md bg-secondary-container/90 text-primary-container text-label-sm font-label-sm backdrop-blur-xs font-semibold">
+                Sangat Baik
+              </span>
+</div>
+</div>
+<div class="p-3 flex flex-col flex-1 justify-between gap-2">
+<div>
+<h2 class="text-body-md font-body-md font-semibold text-on-surface line-clamp-2 leading-snug group-hover:text-primary-container transition-colors">
+                Kalkulator Grafik TI-84 Plus
+              </h2>
+<div class="flex items-center gap-1 mt-1 text-secondary">
+<span class="material-symbols-outlined text-[14px] text-outline">location_on</span>
+<span class="text-body-sm font-body-sm truncate text-secondary">Gedung Laboratorium</span>
+</div>
+</div>
+<div class="pt-1 flex items-baseline justify-between border-t border-surface-variant/40">
+<p class="text-price-lg font-price-lg text-primary-container">Rp450.000</p>
+<span class="text-label-sm font-label-sm text-outline">Lengkap box</span>
+</div>
+</div>
+</article>
+<!-- Product Card 4 -->
+<article class="group bg-surface-container-lowest rounded-2xl border border-surface-variant overflow-hidden flex flex-col justify-between shadow-[0_4px_16px_rgba(36,92,70,0.03)] hover:border-outline-variant transition-all">
+<div class="relative w-full aspect-square bg-surface-container-low overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="An immaculate Joyko scientific calculator lying open with its slide cover arranged neatly nearby on an organic chalk-white surface. Balanced overhead illumination gives a crisp, modern visual representation perfect for student-to-student verification and sustainable circular trading." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqkLPqrhMk-2ohsyJ6R5RSWj60tQ5PMHhmzLOpaabzwMJXBB2nyNEJGHf76zItig2r4nPVAPQb41m4j03RZmmlxOgkcH2xBmM3pgFOCDWp11oPUu53OE_24TUznFZvZaRjguoq2Rx-p-riTuxb8dlp-tNhsP_Hqegt_XckQtK3kjBnMp8D8EVjjoZwfw1ebMC2uy6NrCSqWZd3l3hQ-CzInZiKjSEVgS6mQw1Id26eg11K19aq9GU">
+<button aria-label="Simpan ke favorit" class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center text-secondary hover:text-error transition-colors shadow-sm active:scale-90" type="button">
+<span class="material-symbols-outlined text-[18px]">favorite</span>
+</button>
+<div class="absolute bottom-2 left-2">
+<span class="inline-flex items-center px-2 py-0.5 rounded-md bg-secondary-container/90 text-primary-container text-label-sm font-label-sm backdrop-blur-xs font-semibold">
+                Seperti Baru
+              </span>
+</div>
+</div>
+<div class="p-3 flex flex-col flex-1 justify-between gap-2">
+<div>
+<h2 class="text-body-md font-body-md font-semibold text-on-surface line-clamp-2 leading-snug group-hover:text-primary-container transition-colors">
+                Kalkulator Joyko Ilmiah
+              </h2>
+<div class="flex items-center gap-1 mt-1 text-secondary">
+<span class="material-symbols-outlined text-[14px] text-outline">location_on</span>
+<span class="text-body-sm font-body-sm truncate text-secondary">Asrama Putri</span>
+</div>
+</div>
+<div class="pt-1 flex items-baseline justify-between border-t border-surface-variant/40">
+<p class="text-price-lg font-price-lg text-primary-container">Rp35.000</p>
+<span class="text-label-sm font-label-sm text-outline">Baterai baru</span>
+</div>
+</div>
+</article>
+</div>
+<!-- Campus Peer Suggestion & Safety Banner -->
+<section class="mt-6 p-4 rounded-2xl bg-surface-container-low border border-surface-variant/70 flex items-start gap-3">
+<div class="w-9 h-9 rounded-xl bg-secondary-container flex items-center justify-center flex-shrink-0 text-primary-container">
+<span class="material-symbols-outlined text-[20px]">verified_user</span>
+</div>
+<div class="flex-1">
+<h3 class="text-headline-sm font-headline-sm text-on-surface font-semibold text-[15px] leading-tight">Transaksi Aman di Lingkungan ITK</h3>
+<p class="text-body-sm font-body-sm text-secondary mt-1 leading-relaxed">
+            Gunakan titik temu resmi seperti Plaza ITK atau Perpustakaan untuk cek kondisi fisik kalkulator sebelum membayar.
+          </p>
+</div>
+</section>
+<!-- Clean Pagination State -->
+<div class="mt-6 flex flex-col items-center justify-center gap-2">
+<p class="text-body-sm font-body-sm text-secondary">Menampilkan 4 dari 12 hasil</p>
+<button class="h-10 px-5 rounded-xl bg-surface-container-lowest border border-outline-variant text-on-surface text-label-md font-label-md hover:border-primary-container active:scale-98 transition-all flex items-center gap-2 shadow-sm" type="button">
+<span>Muat Lebih Banyak</span>
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+</div>
+</main>
+<!-- Shared BottomNavBar Execution -->
+<!-- Destination Rule Met: Primary top-level exploration view -->
+<nav class="fixed bottom-0 left-0 right-0 w-full z-50 flex justify-around items-center px-2 py-2 max-w-md mx-auto bg-surface/90 backdrop-blur-md">
+<!-- Tab 1: Beranda -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant font-medium transition-colors duration-150 py-1 flex-1 hover:text-primary active:scale-95" href="#">
+<span class="material-symbols-outlined text-[22px]">home</span>
+<span class="text-label-sm font-label-sm mt-0.5">Beranda</span>
+</a>
+<!-- Tab 2: Jelajahi (ACTIVE STATE - Destination locked via Hierarchy) -->
+<a class="flex flex-col items-center justify-center text-primary-container font-semibold transition-colors duration-150 py-1 flex-1 active:scale-95" href="#">
+<span class="material-symbols-outlined text-[22px] fill-icon">search</span>
+<span class="text-label-sm font-label-sm mt-0.5">Jelajahi</span>
+</a>
+<!-- Tab 3: Jual -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant font-medium transition-colors duration-150 py-1 flex-1 hover:text-primary active:scale-95" href="#">
+<span class="material-symbols-outlined text-[24px]">add_circle</span>
+<span class="text-label-sm font-label-sm mt-0.5">Jual</span>
+</a>
+<!-- Tab 4: Chat -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant font-medium transition-colors duration-150 py-1 flex-1 hover:text-primary active:scale-95 relative" href="#">
+<span class="material-symbols-outlined text-[22px]">chat_bubble</span>
+<span class="text-label-sm font-label-sm mt-0.5">Chat</span>
+</a>
+<!-- Tab 5: Profil -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant font-medium transition-colors duration-150 py-1 flex-1 hover:text-primary active:scale-95" href="#">
+<span class="material-symbols-outlined text-[22px]">person</span>
+<span class="text-label-sm font-label-sm mt-0.5">Profil</span>
+</a>
+</nav>
+</div>
+</body></html>

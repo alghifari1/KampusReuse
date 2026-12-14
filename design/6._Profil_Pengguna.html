@@ -1,0 +1,312 @@
+<!DOCTYPE html><html class="light" lang="id" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Profil Saya - KampusReuse</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error-container": "#93000a",
+            "primary-fixed": "#b5efd2",
+            "on-tertiary-container": "#bac9bf",
+            "inverse-on-surface": "#eff2eb",
+            "on-primary-fixed-variant": "#16503b",
+            "primary-container": "#245c46",
+            "surface-variant": "#e0e3dd",
+            "inverse-surface": "#2d312d",
+            "on-surface": "#191d19",
+            "on-secondary-container": "#5e6661",
+            "surface-container-highest": "#e0e3dd",
+            "tertiary": "#313e36",
+            "tertiary-fixed": "#d7e6db",
+            "on-secondary": "#ffffff",
+            "on-secondary-fixed": "#151d19",
+            "outline-variant": "#c0c9c2",
+            "on-primary-fixed": "#002115",
+            "tertiary-fixed-dim": "#bbcabf",
+            "secondary-container": "#dce5de",
+            "on-tertiary": "#ffffff",
+            "primary": "#044430",
+            "on-background": "#191d19",
+            "surface-container-high": "#e6e9e3",
+            "secondary-fixed": "#dce5de",
+            "surface-bright": "#f7faf4",
+            "on-primary-container": "#99d2b6",
+            "background": "#f7faf4",
+            "on-tertiary-fixed-variant": "#3c4a42",
+            "surface-dim": "#d8dbd5",
+            "on-surface-variant": "#404944",
+            "inverse-primary": "#99d3b7",
+            "tertiary-container": "#48554d",
+            "on-tertiary-fixed": "#121e18",
+            "error": "#ba1a1a",
+            "primary-fixed-dim": "#99d3b7",
+            "secondary": "#58605b",
+            "on-primary": "#ffffff",
+            "secondary-fixed-dim": "#c0c9c2",
+            "on-secondary-fixed-variant": "#404944",
+            "surface-tint": "#316852",
+            "on-error": "#ffffff",
+            "surface-container": "#ecefe8",
+            "error-container": "#ffdad6",
+            "surface-container-lowest": "#ffffff",
+            "outline": "#707973",
+            "surface-container-low": "#f2f5ee",
+            "surface": "#f7faf4"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.5rem",
+            "margin": "1.25rem",
+            "space-lg": "1.5rem",
+            "space-2xl": "3rem",
+            "space-md": "1rem",
+            "space-xl": "2rem",
+            "space-sm": "0.75rem",
+            "space-2xs": "0.25rem",
+            "gutter": "1rem"
+          },
+          "fontFamily": {
+            "body-lg": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "display": ["Plus Jakarta Sans"],
+            "price-lg": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "headline-lg": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "21px", "fontWeight": "400" }],
+            "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "display": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "price-lg": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "headline-sm": ["17px", { "lineHeight": "24px", "fontWeight": "600" }],
+            "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "600" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    body {
+      background-color: #f7faf4;
+      color: #191d19;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background min-h-screen text-on-background selection:bg-secondary-container">
+<!-- Mobile Viewport Shell (390px Max Width on Mobile) -->
+<div class="relative w-full max-w-md mx-auto min-h-screen flex flex-col bg-background">
+<!-- TopAppBar -->
+<header class="bg-surface/90 backdrop-blur-md text-primary docked full-width top-0 sticky z-40">
+<div class="flex justify-between items-center w-full px-5 h-14 max-w-md mx-auto">
+<h1 class="text-headline-sm font-headline-sm font-bold text-primary tracking-tight">
+          Profil Saya
+        </h1>
+<button aria-label="Pengaturan" class="w-9 h-9 flex items-center justify-center rounded-full text-on-surface-variant hover:text-primary transition-colors duration-150 active:scale-95" type="button">
+<span class="material-symbols-outlined text-[22px]">settings</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 px-5 pt-3 pb-24 space-y-5">
+<!-- User Header Card (Bento Level 1) -->
+<section class="bg-surface-container-lowest rounded-2xl p-4 border border-surface-variant shadow-[0_4px_16px_rgba(36,92,70,0.04)] relative overflow-hidden">
+<div class="flex items-start gap-3.5">
+<!-- Student Avatar -->
+<div class="relative flex-shrink-0">
+<img alt="Foto Profil Rian Hidayat" class="w-16 h-16 rounded-full object-cover border-2 border-surface-container" data-alt="A portrait of a cheerful young Southeast Asian male Indonesian university student wearing casual neat clothing with neutral green tones, soft natural daylight in a contemporary campus hall, authentic Scandinavian minimalist photography style with gentle depth of field and high clarity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBt5SeNRMnag_bReezwVhJhRL7Ne-SWLfcb57dyQ6J3s7vLfk4EQ2K-224CP0IJUsmJdJiEwLkgz1SXcKqrccVgwLBU8WCxItD6aa9KDZWUERJvJGZWye4IWj4yf-BtXCy9VAmzGJqkaDYdf37yr8ThLMbFDNHRycVEcpYccTtzxd19vsKQhjK-2a4Wy2tlHTinszYrJyACfiHBJX0ouoHTI5mbzw-B2dsIbAQMhfHMmri4PTObjsWCdCQPZAbcMG5CYmVr80MtwPOh">
+<div class="absolute -bottom-1 -right-1 bg-primary-container text-white rounded-full p-1 border-2 border-surface-container-lowest flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-[12px]" style="font-variation-settings: &quot;FILL&quot; 1;">verified</span>
+</div>
+</div>
+<!-- User Details -->
+<div class="flex-1 min-w-0 pt-0.5">
+<div class="flex items-center gap-1.5 flex-wrap">
+<h2 class="text-headline-sm font-headline-sm text-on-surface truncate">Sesilia Putri Rantetana</h2>
+</div>
+<div class="mt-1 inline-flex items-center gap-1 bg-secondary-container px-2 py-0.5 rounded-md text-primary">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: &quot;FILL&quot; 1;">check_circle</span>
+<span class="text-label-sm font-label-sm font-semibold tracking-normal">Mahasiswa Terverifikasi</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1.5 truncate">Fisika • Institut Teknologi Kalimantan</p>
+<div class="flex items-center gap-1.5 mt-1 text-on-surface-variant">
+<span class="material-symbols-outlined text-[15px] text-outline">mail</span>
+<span class="text-body-sm font-body-sm text-secondary truncate">01241021@student.itk.ac.id</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Compact Activity Summary (3 Stats Grid) -->
+<section class="grid grid-cols-3 gap-2.5">
+<!-- Stat 1 -->
+<div class="bg-surface-container-lowest border border-surface-variant rounded-xl p-3 flex flex-col items-center justify-center text-center shadow-[0_4px_16px_rgba(36,92,70,0.02)] transition-transform active:scale-98">
+<span class="text-display font-display text-primary leading-none">3</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant mt-1.5">Barang Dijual</span>
+</div>
+<!-- Stat 2 -->
+<div class="bg-surface-container-lowest border border-surface-variant rounded-xl p-3 flex flex-col items-center justify-center text-center shadow-[0_4px_16px_rgba(36,92,70,0.02)] transition-transform active:scale-98">
+<span class="text-display font-display text-primary leading-none">12</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant mt-1.5">Transaksi Sukses</span>
+</div>
+<!-- Stat 3 -->
+<div class="bg-surface-container-lowest border border-surface-variant rounded-xl p-3 flex flex-col items-center justify-center text-center shadow-[0_4px_16px_rgba(36,92,70,0.02)] transition-transform active:scale-98">
+<span class="text-display font-display text-primary leading-none">7</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant mt-1.5">Barang Disimpan</span>
+</div>
+</section>
+<!-- Menu Navigation Bento Card -->
+<section class="bg-surface-container-lowest border border-surface-variant rounded-2xl shadow-[0_4px_16px_rgba(36,92,70,0.04)] overflow-hidden divide-y divide-surface-container">
+<!-- Menu 1 -->
+<a class="flex items-center justify-between p-3.5 hover:bg-surface-container-low transition-colors duration-150 group" href="#barang-saya">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-xl bg-secondary-container text-primary flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[20px]">inventory_2</span>
+</div>
+<div class="truncate">
+<p class="text-body-md font-body-md font-semibold text-on-surface truncate">Barang Saya</p>
+<p class="text-body-sm font-body-sm text-secondary truncate">Kelola barang yang sedang kamu iklankan</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-[18px] text-outline group-hover:translate-x-0.5 transition-transform flex-shrink-0 ml-2">chevron_right</span>
+</a>
+<!-- Menu 2 -->
+<a class="flex items-center justify-between p-3.5 hover:bg-surface-container-low transition-colors duration-150 group" href="#riwayat-transaksi">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-xl bg-secondary-container text-primary flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[20px]">receipt_long</span>
+</div>
+<div class="truncate">
+<p class="text-body-md font-body-md font-semibold text-on-surface truncate">Riwayat Transaksi</p>
+<p class="text-body-sm font-body-sm text-secondary truncate">Daftar pembelian &amp; penjualan selesai</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-[18px] text-outline group-hover:translate-x-0.5 transition-transform flex-shrink-0 ml-2">chevron_right</span>
+</a>
+<!-- Menu 3 -->
+<a class="flex items-center justify-between p-3.5 hover:bg-surface-container-low transition-colors duration-150 group" href="#favorit">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-xl bg-secondary-container text-primary flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[20px]">bookmark</span>
+</div>
+<div class="truncate">
+<p class="text-body-md font-body-md font-semibold text-on-surface truncate">Favorit &amp; Wishlist</p>
+<p class="text-body-sm font-body-sm text-secondary truncate">Barang yang kamu simpan</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-[18px] text-outline group-hover:translate-x-0.5 transition-transform flex-shrink-0 ml-2">chevron_right</span>
+</a>
+<!-- Menu 4 -->
+<a class="flex items-center justify-between p-3.5 hover:bg-surface-container-low transition-colors duration-150 group" href="#keamanan">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-xl bg-secondary-container text-primary flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[20px]">shield</span>
+</div>
+<div class="truncate">
+<p class="text-body-md font-body-md font-semibold text-on-surface truncate">Bantuan &amp; Keamanan Kampus</p>
+<p class="text-body-sm font-body-sm text-secondary truncate">Panduan COD aman di ITK</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-[18px] text-outline group-hover:translate-x-0.5 transition-transform flex-shrink-0 ml-2">chevron_right</span>
+</a>
+<!-- Menu 5 -->
+<a class="flex items-center justify-between p-3.5 hover:bg-surface-container-low transition-colors duration-150 group" href="#pengaturan">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-xl bg-secondary-container text-primary flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[20px]">manage_accounts</span>
+</div>
+<div class="truncate">
+<p class="text-body-md font-body-md font-semibold text-on-surface truncate">Pengaturan Akun</p>
+<p class="text-body-sm font-body-sm text-secondary truncate">Keamanan, nomor WhatsApp &amp; notifikasi</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-[18px] text-outline group-hover:translate-x-0.5 transition-transform flex-shrink-0 ml-2">chevron_right</span>
+</a>
+</section>
+<!-- Sustainability Impact Card -->
+<section class="bg-secondary-container/70 border border-outline-variant/40 rounded-2xl p-4 flex items-start gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-container text-white flex items-center justify-center flex-shrink-0 mt-0.5 shadow-sm">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &quot;FILL&quot; 1;">eco</span>
+</div>
+<div class="space-y-1">
+<span class="text-label-sm font-label-sm text-primary uppercase font-bold tracking-wider">Dampak Keberlanjutan ITK</span>
+<p class="text-body-sm font-body-sm text-on-surface-variant leading-relaxed">
+            Terima kasih telah membantu memperpanjang masa pakai barang dan mengurangi limbah di kampus ITK.
+          </p>
+</div>
+</section>
+<!-- Sign Out / Versi Mini Anchor -->
+<div class="pt-2 text-center">
+<button class="text-body-sm font-body-sm text-secondary hover:text-error transition-colors duration-150 inline-flex items-center gap-1.5 active:scale-95" type="button">
+<span class="material-symbols-outlined text-[16px]">logout</span>
+<span class="">Keluar Akun</span>
+</button>
+<p class="text-label-sm font-label-sm text-outline mt-2">KampusReuse ITK v2.4 • Balikpapan</p>
+</div>
+</main>
+<!-- BottomNavBar (Shared Component from JSON) -->
+<!-- Active State Logic: 'Profil' is active and highlighted in primary-container (forest green #245C46) -->
+<nav class="fixed bottom-0 left-0 right-0 w-full z-50 flex justify-around items-center px-2 py-2 max-w-md mx-auto bg-surface/90 backdrop-blur-md">
+<!-- Beranda -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant font-medium transition-colors duration-150 hover:text-primary active:scale-95 py-1 px-3" href="#beranda">
+<span class="material-symbols-outlined text-[24px]">home</span>
+<span class="text-label-sm font-label-sm mt-0.5">Beranda</span>
+</a>
+<!-- Jelajahi -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant font-medium transition-colors duration-150 hover:text-primary active:scale-95 py-1 px-3" href="#jelajahi">
+<span class="material-symbols-outlined text-[24px]">search</span>
+<span class="text-label-sm font-label-sm mt-0.5">Jelajahi</span>
+</a>
+<!-- Jual -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant font-medium transition-colors duration-150 hover:text-primary active:scale-95 py-1 px-3" href="#jual">
+<span class="material-symbols-outlined text-[24px]">add_circle</span>
+<span class="text-label-sm font-label-sm mt-0.5">Jual</span>
+</a>
+<!-- Chat -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant font-medium transition-colors duration-150 hover:text-primary active:scale-95 py-1 px-3" href="#chat">
+<span class="material-symbols-outlined text-[24px]">chat_bubble</span>
+<span class="text-label-sm font-label-sm mt-0.5">Chat</span>
+</a>
+<!-- Profil (Active) -->
+<a class="flex flex-col items-center justify-center text-primary-container font-semibold transition-colors duration-150 active:scale-95 py-1 px-3" href="#profil">
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &quot;FILL&quot; 1;">person</span>
+<span class="text-label-sm font-label-sm mt-0.5">Profil</span>
+</a>
+</nav>
+</div>
+
+
+</body></html>
